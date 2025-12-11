@@ -1,0 +1,14 @@
+# Cat–Dog Binary Image Classification
+
+This project implements a binary image classifier to distinguish between cats and dogs using PyTorch.
+
+## Project Structure
+
+- `data/training_set/`: Original dataset (e.g., Kaggle Dogs vs Cats).
+- `src/model.py`: CNN and ResNet18-based models.
+- `src/train.py`: Training loop and model saving.
+- `src/evaluate.py`: Evaluation on the test set.
+- `models/`: Saved model checkpoints.
+- `reports/`: Plots for accuracy, loss, and confusion matrix.
+
+The code was implemented by our team, following standard best practices for organizing deep learning projects.
